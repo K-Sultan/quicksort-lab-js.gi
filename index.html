@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QuickSort Benchmark Lab</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <p class="eyebrow">Lab 2</p>
+        <h1>QuickSort Benchmark Lab</h1>
+        <p class="subtitle">
+          Sort custom input, then benchmark your QuickSort against JavaScript's
+          built-in sort and inspect the timing analysis right in the page.
+        </p>
+      </section>
+
+      <section class="layout">
+        <section class="card input-card">
+          <h2>Manual Sort</h2>
+          <label for="numbersInput">Comma-separated numbers</label>
+          <input
+            id="numbersInput"
+            type="text"
+            placeholder="Example: 8, 3, 1, 9, 4"
+          />
+
+          <button id="sortButton" type="button">Sort Numbers</button>
+
+          <section class="result-box" aria-live="polite">
+            <h3>Sorted Result</h3>
+            <p id="result">Your sorted numbers will appear here.</p>
+          </section>
+        </section>
+
+        <section class="card benchmark-card">
+          <div class="section-head">
+            <div>
+              <h2>Performance Benchmark</h2>
+              <p>Runs on random arrays and compares average execution times.</p>
+            </div>
+            <button id="benchmarkButton" type="button">Run Benchmark</button>
+          </div>
+
+          <div class="stats-grid">
+            <article class="stat">
+              <span class="stat-label">QuickSort Avg</span>
+              <strong id="quickAverage">-</strong>
+            </article>
+            <article class="stat">
+              <span class="stat-label">Built-in Avg</span>
+              <strong id="builtInAverage">-</strong>
+            </article>
+            <article class="stat">
+              <span class="stat-label">Fastest Overall</span>
+              <strong id="winnerLabel">-</strong>
+            </article>
+          </div>
+
+          <section class="analysis-box">
+            <h3>Analysis</h3>
+            <p id="analysisText">
+              Click "Run Benchmark" to measure both algorithms across multiple
+              input sizes.
+            </p>
+          </section>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Array Size</th>
+                  <th>QuickSort</th>
+                  <th>Built-in Sort</th>
+                  <th>Difference</th>
+                </tr>
+              </thead>
+              <tbody id="benchmarkTableBody">
+                <tr>
+                  <td colspan="4" class="empty-state">
+                    Benchmark results will appear here.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
